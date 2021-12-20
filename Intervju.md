@@ -1,3 +1,5 @@
+"Aplikacija za evidenciju inspekcijskih poslova"
+
 1. Ko ce biti korisnici ove aplikacije? Hoce to biti samo inspektori i eventualno vlasnici nekog objekta(biznisa)?
 2. Koje vrste objekata treba da obuhvata ova aplikacija, odnosno hoce li se koristiti za evidenciju inspekcije npr. ugostiteljskih objekata, javnih 
    ustanova itd.? Koje informacije o objektu treba da budu dostupne?
